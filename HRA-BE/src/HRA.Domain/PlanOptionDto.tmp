@@ -1,0 +1,13 @@
+namespace HRA.Application.DTOs.Insurance;
+
+public record PlanOptionDto(
+    string PlanId,
+    string Name,
+    string Carrier,
+    string MetalLevel,
+    decimal MonthlyPremium,
+    decimal Deductible,
+    decimal OutOfPocketMax,
+    bool IsHsaEligible,
+    bool IsSubsidyEligible,
+    string NetworkType);

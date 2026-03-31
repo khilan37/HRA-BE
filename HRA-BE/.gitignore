@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+obj/
+/TestResults/
+
+# User-specific
+*.user
+*.rsuser
+*.suo
+
+# Logs
+logs/
+*.log
+
+# Packages
+/packages/
+*.nupkg
+
+# VS/JetBrains
+.vs/
+.idea/
+
+# Environment
+.env
+appsettings.Development.json
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.DS_Store
